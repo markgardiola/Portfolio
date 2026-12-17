@@ -8,9 +8,9 @@ I am a fresh graduate of BSIT, building hands-on experience in data analytics, w
 
 | Project | Tools | Focus |
 |---|---|---|
-| Excel_Bike_Sales_Analysis_and_Customer_Insights | Microsoft Excel | Data cleaning, Pivot Tables, customer segmentation, interactive dashboard |
-| SQL_World_Layoffs_Analysis | MySQL | Data cleaning, CTEs, aggregations, window functions, trend analysis |
-| Power_BI_Data_Professional_Survey_Analysis | Power BI, Power Query, DAX | Survey analysis, salary comparisons, career transitions, interactive reporting |
+| [Excel_Bike_Sales_Analysis_and_Customer_Insights](Excel_Bike_Sales_Analysis_and_Customer_Insights) | Microsoft Excel | Data cleaning, Pivot Tables, customer segmentation, interactive dashboard |
+| [SQL_World_Layoffs_Analysis](SQL_World_Layoffs_Analysis) | MySQL | Data cleaning, CTEs, aggregations, window functions, trend analysis |
+| [Power_BI_Data_Professional_Survey_Analysis](Power_BI_Data_Professional_Survey_Analysis) | Power BI, Power Query, DAX | Survey analysis, salary comparisons, career transitions, interactive reporting |
 
 ## Skills Demonstrated
 
