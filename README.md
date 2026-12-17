@@ -24,18 +24,25 @@ I am a fresh graduate of BSIT, building hands-on experience in data analytics, w
 ## Repository Structure
 
 ```text
-Portfolio/
-├── README.md
-├── excel/
-│   ├── README.md
-│   └── Bike_Sales_Analysis_and_Customer_Insights.xlsx
-├── sql/
-│   ├── README.md
+Data-Analyst-Portfolio/
+│
+├── 01-Excel-Bike-Sales-Analysis-and-Customer-Insights/
+│   ├── dataset/
+│   ├── Bike_Sales_Analysis_and_Customer_Insights.xlsx
+│   ├── dashboard_screenshot.png
+│   └── README.md
+│
+├── 02-SQL-World-Layoffs-Analysis/
+│   ├── dataset/
 │   ├── Data_Cleaning.sql
-│   └── Exploratory_Data_Analysis.sql
-└── power_bi/
-    ├── README.md
-    └── Power BI Project - Data Professional Survey Breakdown.pbix
+│   ├── Exploratory_Data_Analysis.sql
+│   └── README.md
+│
+└── 03-Power-BI-Data-Professional-Survey-Analysis/
+    ├── dataset/
+    ├── Power_BI_Project_Data_Professional_Survey_Breakdown.pbix
+    ├── dashboard_screenshot_1.png
+    └── README.md
 ```
 
 ## Contact
