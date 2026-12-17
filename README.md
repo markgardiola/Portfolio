@@ -1,4 +1,4 @@
-# Data Analyst Portfolio
+# MARK S. GARDIOLA | Data Analyst
 
 Welcome to my Data Analyst portfolio. This repository showcases practical projects using **Microsoft Excel, SQL, and Power BI** to clean, analyze, and communicate insights from structured datasets.
 
@@ -38,14 +38,7 @@ Portfolio/
     └── Power BI Project - Data Professional Survey Breakdown.pbix
 ```
 
-## About This Portfolio
-
-These are personal learning and portfolio projects created to demonstrate practical data analytics skills. The analysis reflects the contents of the included workbooks, SQL scripts, and Power BI report.
-
-**Note:** Dataset source links and any required usage/licensing details should be added to the individual project READMEs before publication. Replace the screenshot placeholders in each project README with screenshots of the final work.
-
 ## Contact
 
 - **GitHub:** [markgardiola](https://github.com/markgardiola)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your professional email address]
+- **Email:** [gardiolamark2003@gmail.com]
