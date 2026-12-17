@@ -41,4 +41,4 @@ Portfolio/
 ## Contact
 
 - **GitHub:** [markgardiola](https://github.com/markgardiola)
-- **Email:** [gardiolamark2003@gmail.com]
+- **Email:** [gardiolamark2003@gmail.com](gardiolamark2003@gmail.com)
