@@ -2,7 +2,7 @@
 
 Welcome to my portfolio. This repository showcases practical projects using **Microsoft Excel, SQL, and Power BI** to clean, analyze, and communicate insights from structured datasets.
 
-I am a fresh graduate of BSIT building hands-on experience in data analytics, with a focus on data preparation, exploratory analysis, dashboard development, and business-oriented reporting.
+I am a fresh graduate of BSIT, building hands-on experience in data analytics, with a focus on data preparation, exploratory analysis, dashboard development, and business-oriented reporting.
 
 ## Projects
 
