@@ -1,6 +1,6 @@
 # MARK S. GARDIOLA | Data Analyst
 
-Welcome to my Data Analyst portfolio. This repository showcases practical projects using **Microsoft Excel, SQL, and Power BI** to clean, analyze, and communicate insights from structured datasets.
+Welcome to my portfolio. This repository showcases practical projects using **Microsoft Excel, SQL, and Power BI** to clean, analyze, and communicate insights from structured datasets.
 
 I am a fresh BSIT graduate building hands-on experience in data analytics, with a focus on data preparation, exploratory analysis, dashboard development, and business-oriented reporting.
 
