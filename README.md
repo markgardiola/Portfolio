@@ -8,9 +8,9 @@ I am a fresh graduate of BSIT, building hands-on experience in data analytics, w
 
 | Project | Tools | Focus |
 |---|---|---|
-| [Bike Sales Analysis & Customer Insights](./excel/README.md) | Microsoft Excel | Data cleaning, Pivot Tables, customer segmentation, interactive dashboard |
-| [World Layoffs: Data Cleaning & Exploratory Analysis](./sql/README.md) | MySQL | Data cleaning, CTEs, aggregations, window functions, trend analysis |
-| [Data Professional Survey Breakdown](./power_bi/README.md) | Power BI, Power Query, DAX | Survey analysis, salary comparisons, career transitions, interactive reporting |
+| [[https://github.com/markgardiola/Portfolio/tree/main/Excel_Bike_Sales_Analysis_and_Customer_Insights](https://github.com/markgardiola/Portfolio/tree/main/Excel_Bike_Sales_Analysis_and_Customer_Insights)](./excel/README.md) | Microsoft Excel | Data cleaning, Pivot Tables, customer segmentation, interactive dashboard |
+| [[World Layoffs: Data Cleaning & Exploratory Analysis](https://github.com/markgardiola/Portfolio/tree/main/SQL_World_Layoffs_Analysis)](./sql/README.md) | MySQL | Data cleaning, CTEs, aggregations, window functions, trend analysis |
+| [[Data Professional Survey Breakdown](https://github.com/markgardiola/Portfolio/tree/main/Power_BI_Data_Professional_Survey_Analysis)](./power_bi/README.md) | Power BI, Power Query, DAX | Survey analysis, salary comparisons, career transitions, interactive reporting |
 
 ## Skills Demonstrated
 
